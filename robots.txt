@@ -1,0 +1,4 @@
+# Dipesh Karki portfolio. No canonical host is live right now, so no Sitemap line:
+# add one (and a sitemap.xml) when hosting is re-enabled.
+User-agent: *
+Allow: /
